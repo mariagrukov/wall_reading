@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prototype · Urban Memory</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/inferencejs"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Urban Memory</a>
+    <nav><a class="" href="index.html">Project</a>
+<a class="" href="buildings.html">Buildings</a>
+<a class="" href="classes.html">Classes</a>
+<a class="active" href="prototype.html">Prototype</a></nav>
+  </header>
+
+  <main>
+    <section class="section page-title">
+      <p class="eyebrow">Prototype</p>
+      <h1>Фото → class_id → карточка</h1>
+      <p>Пока сайт работает в mock mode. После обучения модели Roboflow включается в <code>js/roboflow-config.js</code>.</p>
+      <span class="status-dot">mock mode</span>
+    </section>
+
+    <section class="prototype-layout">
+      <div class="upload-panel">
+        <label class="file-drop">
+          <input id="facadeInput" type="file" accept="image/*">
+          <span>Загрузить фото фасада</span>
+        </label>
+
+        <label class="field-label" for="mockClass">Demo class</label>
+        <select id="mockClass"></select>
+        <button id="scanButton" class="button">Запустить demo scan</button>
+        <p id="mlConfidence" class="muted">ML confidence: —</p>
+      </div>
+
+      <div id="imagePreview" class="image-preview placeholder">Фото появится здесь</div>
+      <article id="resultCard" class="result-card empty">Карточка появится после scan</article>
+    </section>
+  </main>
+
+  <footer class="site-footer">Demo logic: js/app.js · Roboflow config: js/roboflow-config.js</footer>
+  <script src="js/roboflow-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
